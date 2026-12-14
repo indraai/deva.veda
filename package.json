@@ -71,7 +71,16 @@
   "bugs": {
     "url": "https://github.com/indraai/deva.veda/issues"
   },
-  "homepage": "https://indra.ai",
+  "homepage": "https://deva.world/devas/veda",
+  "eslintConfig": {
+    "parserOptions": {
+      "ecmaVersion": "latest"
+    }
+  },
+  "engines": {
+    "npm": ">=9.5.1",
+    "node": ">=24.23.0"
+  },
   "dependencies": {
     "@indra.ai/deva": "^1.68.19",
     "he": "^2.0.0"
