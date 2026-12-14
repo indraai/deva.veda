@@ -9,8 +9,8 @@
 
 name: {{profile.name}}
 emoji: {{prompt.emoji}}
-tag: {{profile.hashtag}}
-tags: {{profile.hashtags}}
+tag: {{profile.vector}}
+tags: {{profile.vectors}}
 describe: {{profile.describe}}
 warning: {{profile.warning}}
 

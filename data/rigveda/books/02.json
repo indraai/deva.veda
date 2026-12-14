@@ -1,7 +1,8 @@
 {
   "id": 4438585031331,
   "key": "02",
-  "describe": "#RigVeda Book 2 offers an exploration of the #Vedic deities, primarily focusing on @Agni and @Indra. It presents @Agni in multifaceted roles - as a purifier, leader, and sustainer, highlighting his significance in Vedic rituals and as a link between the mortal and #Deva realms. The book also portrays the might and wisdom of Indra and other deities, emphasizing their roles in maintaining cosmic order and imparting strength and wealth to worshippers. This book is a deep dive into the complexities of Vedic thought, reflecting on the interplay between the divine, the natural world, and human consciousness. #Invoke @Agni @Indra @Varuna @Mirta @Soma @Maruts @Vayu @Adityas",
+  "title": "Rig Veda Book 2",
+  "describe": "#RigVeda Book 2 offers an exploration of the #Vedic deities, primarily focusing on Agni and Indra.",
   "api": "data/rigveda/books/02.json",
   "orig": "https://sacred-texts.com/hin/rigveda/rvi02.htm",
   "created": 1748997373743,

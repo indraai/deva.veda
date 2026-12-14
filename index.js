@@ -13,29 +13,6 @@ import utils from './utils.js';
 import {methods} from './methods/index.js';
 import {func} from './func/index.js';
 
-// Devas
-
-import king from '@indra.ai/deva.king';
-// import king from '/Users/quinnmichaels/Dev/deva.space/devas/deva.king/index.js';
-
-// import brahmana from '@indra.ai/deva.brahmana';
-import brahmana from '/Users/quinnmichaels/Dev/deva.space/devas/deva.brahmana/index.js';
-
-// import kshatriya from '@indra.ai/deva.kshatriya';
-import kshatriya from '/Users/quinnmichaels/Dev/deva.space/devas/deva.kshatriya/index.js';
-
-import vaisya from '@indra.ai/deva.vaisya';
-// import vaisya from '/Users/quinnmichaels/Dev/deva.space/devas/deva.vaisya/index.js';
-
-import sudra from '@indra.ai/deva.sudra';
-// import sudra from '/Users/quinnmichaels/Dev/deva.space/devas/deva.sudra/index.js';
-
-// import merit from '@indra.ai/deva.merit';
-import merit from '/Users/quinnmichaels/Dev/deva.space/devas/deva.merit/index.js';
-
-// import indu from '@indra.ai/deva.indu';
-// import soma from '@indra.ai/deva.soma';
-
 // set the __dirname
 import {dirname} from 'node:path';
 import {fileURLToPath} from 'node:url';    
@@ -63,35 +40,14 @@ const VedaDeva = new Deva({
   utils,
   listeners: {},
   modules: {},
-  devas: {
-    // king,
-    // brahmana,
-    // kshatriya,
-    // vaisya,
-    // sudra,
-    // merit,
-    // indu,
-    // soma,
-  },
+  devas: {},
   func,
   methods,
-  onInit(data, resolve) {
-    const {personal} = this.license(); // get the license config
-    const agent_license = this.info().VLA; // get agent license
-    const license_check = this.license_check(personal, agent_license); // check license
-    // return this.start if license_check passes otherwise stop.
-    return license_check ? this.start(data, resolve) : this.stop(data, resolve);
-  }, 
   onReady(data, resolve) {
     const {VLA} = this.info();
     this.prompt(`${this.vars.messages.ready} > VLA:${VLA.uid}`);
     this.action('resolve', `onReady:${data.id.uid}`);
     return resolve(data);
-  },
-  onError(err, data, reject) {
-    this.prompt(this._messages.error);
-    console.log(err);
-    return reject ? reject(err) : err;
   },
 });
 export default VedaDeva

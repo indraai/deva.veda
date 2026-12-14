@@ -1,7 +1,8 @@
 {
   "id": 3825806980264,
   "key": "06",
-  "describe": "Review book 6 for describe.",
+  "title": "Rig Veda Book 6",
+  "describe": "Rig Veda Book 6",
   "api": "data/rigveda/books/06.json",
   "orig": "https://sacred-texts.com/hin/rigveda/rvi06.htm",
   "created": 1748997373801,

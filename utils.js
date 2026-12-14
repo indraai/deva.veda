@@ -7,7 +7,7 @@
 
 import fs from 'fs'; // include for file system manipulation.
 import path from 'path'; // include for path joining
-import he from 'he'; // used for html entity encoding and decoding.
+import {decode} from 'he'; // used for html entity encoding and decoding.
 
 // set the __dirname
 import {dirname} from 'node:path';
@@ -50,7 +50,7 @@ export default {
 
   process(input) {
     const {key, content} = input;
-    const decoded = he.decode(content)
+    const decoded = decode(content)
 
     const titleStr = /<h3.+>(.+)<\/h3>/g;
     const textStr = /<p>(\d+)?\.?\s?(.+)?<\/p>/g;

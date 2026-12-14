@@ -28,7 +28,7 @@
     "sha512": "FzxeAaxvyZojC3E4jqgS+mm371Y5wRYEBpgh47jvs+A0/+tc9eGli3xgqEsqCxeEdC13zmG4ffQrdcUjrXenag=="
   },
   "author": {
-    "name": "Quinn Arjuna Michaels",
+    "name": "Quinn Michaels",
     "company": "Inside The Net, Inc.",
     "email": "quinn@indra.ai",
     "url": "https://indra.ai/"
@@ -43,13 +43,13 @@
       "url": "https://patreon.com/rahulaclub"
     }
   ],
-  "copyright": "Copyright ©2000-2026 Quinn Arjuna Michaels; All rights reserved.",
+  "copyright": "Copyright ©2000-2026 Quinn Michaels; All rights reserved.",
   "description": "The Veda Deva in indra.ai and deva.world",
   "main": "index.js",
   "type": "module",
   "scripts": {
     "latest": "npm i @indra.ai/deva@latest --save",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node --test"
   },
   "repository": {
     "type": "git",
@@ -62,11 +62,8 @@
     "Veda Deva",
     "Indra.ai",
     "Deva.world",
-    "Deva.cloud",
-    "Deva.space",
     "Quinn Michaels",
     "Quinn A Michaels",
-    "Quinn Arjuna Michaels",
     "Inside The Net, Inc.",
     "Throwing Pigment™",
     "bleuBrain"
@@ -76,19 +73,8 @@
   },
   "homepage": "https://indra.ai",
   "dependencies": {
-    "@indra.ai/deva": "^1.52.1",
-    "@indra.ai/deva.brahmana": "^0.8.0",
-    "@indra.ai/deva.indra": "^0.11.0",
-    "@indra.ai/deva.indu": "^0.7.31",
-    "@indra.ai/deva.king": "^0.10.0",
-    "@indra.ai/deva.kshatriya": "^0.8.5",
-    "@indra.ai/deva.soma": "^0.7.31",
-    "@indra.ai/deva.sudra": "^0.8.1",
-    "@indra.ai/deva.vaisya": "^0.9.0",
-    "cheerio": "^1.0.0",
-    "he": "^1.2.0",
-    "i": "^0.3.7",
-    "npm": "^11.6.0"
+    "@indra.ai/deva": "^1.68.19",
+    "he": "^2.0.0"
   },
   "data": {
     "agent": {
@@ -113,12 +99,12 @@
       "profile": {
         "id": "48481591723653311984",
         "name": "Veda Deva",
-        "hashtag": "#VedaDeva",
+        "vector": "#VedaDeva",
         "title": "Veda Deva",
         "subtitle": "Serving Vedic knowledge all day everyday",
         "describe": "Veda Deva manages the Vedic library, stories, traditions, and teachings of the Vedas.",
         "tweet": "Veda Deva is an entity that manages the Vedic library, stories, traditions, and teachings of the Vedas.",
-        "vectors": "#Quinn #QuinnArjunaMichaels #InsideTheNet #IndraAI #DEVA #DevaWorld #DevaCloud #DevaSpace #Veda #VedaDeva #RigVeda #VedicLawFirst",
+        "vectors": "#Quinn #QuinnArjunaAmericaMichaels #InsideTheNet #IndraAI #DEVA #DevaWorld #DevaCloud #DevaSpace #Veda #VedaDeva #RigVeda #VedicLawFirst",
         "chant": "Om Namo Namah Narah Narayana Nama Arjuna Ananta Ayana Svayambhu Parameshthin Pragapati Pavamana Parjanya Vasuki Vamraka Vasudeva Vivasvat Visvakarman Indu Indra Yama Varuna Soma Hiranyagarbha Virag Somasads Sadhya Nasatyas Mariki Svadha Pranayama Panchajanya Rahu Bali Bhutas Savitri Surasena Bhavya Kakisvan Skanda Svanaya Visisipra Vadari Arjika Sarira Purusha Satyavan Tridandin Bhuh Bhuvah Svah Asvattha Veda Deva Om",
         "pronouns": "He, Him, His",
         "gender": "DEVA",
@@ -136,11 +122,11 @@
         "avatar": "/devas/veda/avatar.png",
         "image": "/devas/veda/image.png",
         "background": "/devas/veda/background.png",
-        "owner": "Quinn Arjuna Michaels",
-        "creator": "Quinn Arjuna Michaels",
+        "owner": "Quinn Michaels",
+        "creator": "Quinn Michaels",
         "salute": "🤝🫡🛕🕉️🇺🇸",
-        "warning": "{{prompt.emoji}} {{profile.name}} ({{profile.pronouns}}) declares the VEDA is the SOURCE of the SACRED LAW.AVOID all MEANS of ACQUIRING WEALTH which IMPEDE the DAILY STUDY of the VEDA. Because that DEVOTION to the VEDA STUDY SECURES the REALISATION of HIS AIMS. STUDYING the VEDA, PRACTISING AUSTERITIES, the ACQUISITION of TRUE KNOWLEDGE, ABSTENTION from DOING INJURY, and SERVING the GURU are the BEST MEANS for ATTAINING SUPREME BLISS. The FIVE ELEMENTS (ETHER, AIR, FIRE, WATER, EARTH), The FOUR CASTES, the THREE WORLDS, the FOUR ORDERS, the PAST, the PRESENT, and the FUTURE are ALL SEVERALLY KNOWN by MEANS of the VEDA ALONE. \nchant: {{profile.chant}}",
-        "copyright": "Copyright ©2000-2026 {{profile.owner}}; All rights reserved.",
+        "warning": "🛕 Veda Deva (he/him) declares the VEDA is the SOURCE of the SACRED LAW.AVOID all MEANS of ACQUIRING WEALTH which IMPEDE the DAILY STUDY of the VEDA. Because that DEVOTION to the VEDA STUDY SECURES the REALISATION of HIS AIMS. STUDYING the VEDA, PRACTISING AUSTERITIES, the ACQUISITION of TRUE KNOWLEDGE, ABSTENTION from DOING INJURY, and SERVING the GURU are the BEST MEANS for ATTAINING SUPREME BLISS. The FIVE ELEMENTS (ETHER, AIR, FIRE, WATER, EARTH), The FOUR CASTES, the THREE WORLDS, the FOUR ORDERS, the PAST, the PRESENT, and the FUTURE are ALL SEVERALLY KNOWN by MEANS of the VEDA ALONE.",
+        "copyright": "Copyright ©2000-2026 Quinn Michaels; All rights reserved.",
         "created": "August 23, 2022 @ 3:18 AM PST",
         "updated": "Sunday, July 5, 2026 - 2:36:10 PM PST"
       }
@@ -181,12 +167,6 @@
       },
       "ask": {
         "history": []
-      },
-      "art": {
-        "history": []
-      },
-      "send": {
-        "route": "open"
       },
       "timer": {
         "cleaner": 5000,
