@@ -15,7 +15,7 @@ import {fileURLToPath} from 'node:url';
 const __dirname = dirname(fileURLToPath(import.meta.url));
 
 function getProcessingData(file) {
-  const data = fs.readFileSync(path.join(__dirname, 'data', 'processing', `${file}.json`));
+  const data = fs.readFileSync(path.join(__dirname, 'processing', `${file}.json`));
   const {DATA} = JSON.parse(data);
   return DATA;
 }

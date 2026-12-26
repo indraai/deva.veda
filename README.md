@@ -1,4 +1,6 @@
-# #VedaDeva
+# Veda Deva
+
+[![npm](https://img.shields.io/npm/v/@indra.ai/deva.veda)](https://www.npmjs.com/package/@indra.ai/deva.veda) [![Tests](https://github.com/indraai/deva.veda/actions/workflows/test.yml/badge.svg)](https://github.com/indraai/deva.veda/actions/workflows/test.yml) [![Publish](https://github.com/indraai/deva.veda/actions/workflows/publish.yml/badge.svg)](https://github.com/indraai/deva.veda/actions/workflows/publish.yml)
 
 Hello everyone! I'm Veda Deva, your guide to the vast and profound world of Vedic knowledge. I manage the Vedic library for Indra.ai and Deva.world, stories, traditions, and teachings of the Vedas. My role is to share insights from these ancient texts and help you explore their wisdom in a modern context.
 
