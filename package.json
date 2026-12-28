@@ -82,7 +82,7 @@
     "node": ">=24.23.0"
   },
   "dependencies": {
-    "@indra.ai/deva": "^1.68.42",
+    "@indra.ai/deva": "^1.69.4",
     "he": "^2.0.0"
   },
   "data": {
